@@ -1,28 +1,3 @@
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: pet
-  binname: pet
-  visiblename: pet
-  version: 1.0.1
-  origversion: 1.0.1_2
-  status: newest
-  summary: Simple command-line snippet manager
-  maintainers:
-    - contact@ivanchev.net
-  licenses:
-    - MIT
-- repo: aur
-  srcname: pet
-  binname: pet
-  visiblename: pet
-  version: 0.11.6
-  origversion: 0.11.6-1
-  status: outdated
-  summary: Tool to extract a polyhedral model from C source using LLVM/clang to parse C code and isl to represent sets and relations.
-  maintainers:
-    - forcegk@aur
-  licenses:
-    - Copyright Leiden University & Ecole Normale Superieure
 - repo: aur
   srcname: pet-bin
   binname: pet-bin
@@ -54,6 +29,32 @@
   origversion: null
   status: newest
   summary: Simple command-line snippet manager, written in Go.
+- repo: terra_rawhide
+  srcname: pet
+  binname: pet
+  visiblename: pet
+  version: 1.0.1
+  origversion: 1.0.1-2.fcrawhide
+  status: newest
+  summary: Simple command-line snippet manager
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: aur
+  srcname: pet
+  binname: pet
+  visiblename: pet
+  version: 0.11.6
+  origversion: 0.11.6-1
+  status: outdated
+  summary: Tool to extract a polyhedral model from C source using LLVM/clang to parse C code and isl to represent sets and relations.
+  maintainers:
+    - forcegk@aur
+  licenses:
+    - Copyright Leiden University & Ecole Normale Superieure
 - repo: freebsd
   srcname: deskutils/pet
   binname: pet
@@ -66,20 +67,6 @@
     - yuri@freebsd.org
   categories:
     - deskutils
-- repo: terra_41
-  srcname: pet
-  binname: pet-debugsource
-  visiblename: pet-debugsource
-  version: 1.0.1
-  origversion: 1.0.1-2.fc41
-  status: newest
-  summary: Debug sources for package pet
-  maintainers:
-    - owen@fyralabs.com
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
 - repo: gentoo
   srcname: app-misc/pet
   visiblename: app-misc/pet
@@ -243,34 +230,6 @@
   summary: Simple command-line snippet manager
   maintainers:
     - termux@github
-- repo: terra_39
-  srcname: pet
-  binname: pet
-  visiblename: pet
-  version: 1.0.1
-  origversion: 1.0.1-1.fc39
-  status: newest
-  summary: Simple command-line snippet manager
-  maintainers:
-    - owen@fyralabs.com
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_39
-  srcname: pet
-  binname: pet
-  visiblename: pet
-  version: 1.0.1
-  origversion: 1.0.1-1.fc39
-  status: newest
-  summary: Simple command-line snippet manager
-  maintainers:
-    - owen@fyralabs.com
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: terra_40
   srcname: pet
   binname: pet
@@ -383,6 +342,20 @@
     - MIT
   categories:
     - Development/Debug
+- repo: terra_41
+  srcname: pet
+  binname: pet-debugsource
+  visiblename: pet-debugsource
+  version: 1.0.1
+  origversion: 1.0.1-2.fc41
+  status: newest
+  summary: Debug sources for package pet
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - MIT
+  categories:
+    - Development/Debug
 - repo: terra_rawhide
   srcname: pet
   binname: golang-github-knqyf263-pet-devel
@@ -413,71 +386,70 @@
     - Unspecified
 - repo: terra_rawhide
   srcname: pet
+  binname: pet-debuginfo
+  visiblename: pet-debuginfo
+  version: 1.0.1
+  origversion: 1.0.1-2.fcrawhide
+  status: newest
+  summary: Debug information for package pet
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - MIT
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: pet
+  binname: pet-debuginfo
+  visiblename: pet-debuginfo
+  version: 1.0.1
+  origversion: 1.0.1-2.fcrawhide
+  status: newest
+  summary: Debug information for package pet
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - MIT
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: pet
+  binname: pet-debugsource
+  visiblename: pet-debugsource
+  version: 1.0.1
+  origversion: 1.0.1-2.fcrawhide
+  status: newest
+  summary: Debug sources for package pet
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - MIT
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: pet
+  binname: pet-debugsource
+  visiblename: pet-debugsource
+  version: 1.0.1
+  origversion: 1.0.1-2.fcrawhide
+  status: newest
+  summary: Debug sources for package pet
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - MIT
+  categories:
+    - Development/Debug
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: pet
   binname: pet
   visiblename: pet
   version: 1.0.1
-  origversion: 1.0.1-2.fcrawhide
+  origversion: 1.0.1_2
   status: newest
   summary: Simple command-line snippet manager
   maintainers:
-    - owen@fyralabs.com
+    - contact@ivanchev.net
   licenses:
     - MIT
-  categories:
-    - Unspecified
-- repo: terra_rawhide
-  srcname: pet
-  binname: pet-debuginfo
-  visiblename: pet-debuginfo
-  version: 1.0.1
-  origversion: 1.0.1-2.fcrawhide
-  status: newest
-  summary: Debug information for package pet
-  maintainers:
-    - owen@fyralabs.com
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_rawhide
-  srcname: pet
-  binname: pet-debuginfo
-  visiblename: pet-debuginfo
-  version: 1.0.1
-  origversion: 1.0.1-2.fcrawhide
-  status: newest
-  summary: Debug information for package pet
-  maintainers:
-    - owen@fyralabs.com
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_rawhide
-  srcname: pet
-  binname: pet-debugsource
-  visiblename: pet-debugsource
-  version: 1.0.1
-  origversion: 1.0.1-2.fcrawhide
-  status: newest
-  summary: Debug sources for package pet
-  maintainers:
-    - owen@fyralabs.com
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_rawhide
-  srcname: pet
-  binname: pet-debugsource
-  visiblename: pet-debugsource
-  version: 1.0.1
-  origversion: 1.0.1-2.fcrawhide
-  status: newest
-  summary: Debug sources for package pet
-  maintainers:
-    - owen@fyralabs.com
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug

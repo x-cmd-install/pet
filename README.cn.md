@@ -23,16 +23,6 @@ x install pet
 | Sh | 15 | 1 | 6 | 1 |
 | Markdown | 0 | 440 | 140 | 2 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **3.7 / 10**
-
-评分最低的几项:
-
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Security-Policy** (4/10) — security policy file detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/knqyf263/pet>
@@ -46,7 +36,7 @@ x install pet
 
 ## 流行度
 
-- **Star**: 5,397 · **Fork**: 253 · **开放 issue**: 144 · **贡献者**: 63
+- **Star**: 5,397 · **Fork**: 255 · **开放 issue**: 144 · **贡献者**: 63
 
 ## 累计统计
 
@@ -56,12 +46,12 @@ x install pet
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 0 | 1 | 3 | 0 | 1 | 1 |
-| last720d | 2024-12-10 | 0 | 6 | 8 | 0 | 4 | 15 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 0 | 1 | 3 | 0 | 1 | 1 |
+| last720d | 2024-12-11 | 0 | 6 | 8 | 0 | 4 | 15 |
 
 ## Release 资产
 
@@ -87,6 +77,16 @@ x install pet
 | [pet_1.0.1_windows_arm64.tar.gz](https://github.com/knqyf263/pet/releases/download/v1.0.1/pet_1.0.1_windows_arm64.tar.gz) | 3.8 MiB | `native/win/arm64` |
 | [pet_1.0.1_windows_armv6.tar.gz](https://github.com/knqyf263/pet/releases/download/v1.0.1/pet_1.0.1_windows_armv6.tar.gz) | 3.9 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/pet) 上共有 **36** 个发行版报告此项目。**28** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.0.1` | ✅ latest |
+| Nix unstable | `1.0.1` | ✅ latest |
+| Void | `1.0.1` | ✅ latest |
+
 ## 改进这些数据
 
 pet 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `pet` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -96,4 +96,4 @@ pet 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:57:14Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:27:59Z._

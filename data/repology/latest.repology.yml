@@ -1,3 +1,48 @@
+- repo: nix_stable_25_05
+  srcname: pet
+  visiblename: pet
+  version: 1.0.1
+  origversion: null
+  status: newest
+  summary: Simple command-line snippet manager, written in Go
+  maintainers:
+    - wael.nasreddine@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: pet
+  visiblename: pet
+  version: 0.8.4
+  origversion: null
+  status: outdated
+  summary: Simple command-line snippet manager, written in Go
+  maintainers:
+    - wael.nasreddine@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: pet
+  visiblename: pet
+  version: 0.9.0
+  origversion: null
+  status: outdated
+  summary: Simple command-line snippet manager, written in Go
+  maintainers:
+    - wael.nasreddine@gmail.com
+  licenses:
+    - MIT
+- repo: aur
+  srcname: pet
+  binname: pet
+  visiblename: pet
+  version: 0.11.6
+  origversion: 0.11.6-1
+  status: outdated
+  summary: Tool to extract a polyhedral model from C source using LLVM/clang to parse C code and isl to represent sets and relations.
+  maintainers:
+    - forcegk@aur
+  licenses:
+    - Copyright Leiden University & Ecole Normale Superieure
 - repo: aur
   srcname: pet-bin
   binname: pet-bin
@@ -29,32 +74,6 @@
   origversion: null
   status: newest
   summary: Simple command-line snippet manager, written in Go.
-- repo: terra_rawhide
-  srcname: pet
-  binname: pet
-  visiblename: pet
-  version: 1.0.1
-  origversion: 1.0.1-2.fcrawhide
-  status: newest
-  summary: Simple command-line snippet manager
-  maintainers:
-    - owen@fyralabs.com
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: aur
-  srcname: pet
-  binname: pet
-  visiblename: pet
-  version: 0.11.6
-  origversion: 0.11.6-1
-  status: outdated
-  summary: Tool to extract a polyhedral model from C source using LLVM/clang to parse C code and isl to represent sets and relations.
-  maintainers:
-    - forcegk@aur
-  licenses:
-    - Copyright Leiden University & Ecole Normale Superieure
 - repo: freebsd
   srcname: deskutils/pet
   binname: pet
@@ -132,39 +151,6 @@
     - MIT
   categories:
     - app-misc
-- repo: nix_stable_24_05
-  srcname: pet
-  visiblename: pet
-  version: 0.8.4
-  origversion: null
-  status: outdated
-  summary: Simple command-line snippet manager, written in Go
-  maintainers:
-    - wael.nasreddine@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: pet
-  visiblename: pet
-  version: 0.9.0
-  origversion: null
-  status: outdated
-  summary: Simple command-line snippet manager, written in Go
-  maintainers:
-    - wael.nasreddine@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: pet
-  visiblename: pet
-  version: 1.0.1
-  origversion: null
-  status: newest
-  summary: Simple command-line snippet manager, written in Go
-  maintainers:
-    - wael.nasreddine@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_25_11
   srcname: pet
   visiblename: pet
@@ -177,6 +163,17 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: pet
+  visiblename: pet
+  version: 1.0.1
+  origversion: null
+  status: newest
+  summary: Simple command-line snippet manager, written in Go
+  maintainers:
+    - wael.nasreddine@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: pet
   visiblename: pet
   version: 1.0.1
@@ -360,6 +357,20 @@
   srcname: pet
   binname: golang-github-knqyf263-pet-devel
   visiblename: golang-github-knqyf263-pet-devel
+  version: 1.0.1
+  origversion: 1.0.1-2.fcrawhide
+  status: newest
+  summary: Simple command-line snippet manager
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: terra_rawhide
+  srcname: pet
+  binname: pet
+  visiblename: pet
   version: 1.0.1
   origversion: 1.0.1-2.fcrawhide
   status: newest

@@ -1,36 +1,10 @@
-- repo: nix_stable_25_05
+- repo: homebrew
   srcname: pet
   visiblename: pet
   version: 1.0.1
   origversion: null
   status: newest
-  summary: Simple command-line snippet manager, written in Go
-  maintainers:
-    - wael.nasreddine@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: pet
-  visiblename: pet
-  version: 0.8.4
-  origversion: null
-  status: outdated
-  summary: Simple command-line snippet manager, written in Go
-  maintainers:
-    - wael.nasreddine@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: pet
-  visiblename: pet
-  version: 0.9.0
-  origversion: null
-  status: outdated
-  summary: Simple command-line snippet manager, written in Go
-  maintainers:
-    - wael.nasreddine@gmail.com
-  licenses:
-    - MIT
+  summary: Simple command-line snippet manager
 - repo: aur
   srcname: pet
   binname: pet
@@ -79,7 +53,7 @@
   binname: pet
   visiblename: deskutils/pet
   version: 1.0.1
-  origversion: 1.0.1_16
+  origversion: 1.0.1_17
   status: newest
   summary: Simple command-line snippet manager, written in Go
   maintainers:
@@ -103,13 +77,6 @@
     - MIT
   categories:
     - app-misc
-- repo: homebrew
-  srcname: pet
-  visiblename: pet
-  version: 1.0.1
-  origversion: null
-  status: newest
-  summary: Simple command-line snippet manager
 - repo: homebrew
   srcname: pet
   visiblename: pet
@@ -151,6 +118,39 @@
     - MIT
   categories:
     - app-misc
+- repo: nix_stable_24_05
+  srcname: pet
+  visiblename: pet
+  version: 0.8.4
+  origversion: null
+  status: outdated
+  summary: Simple command-line snippet manager, written in Go
+  maintainers:
+    - wael.nasreddine@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: pet
+  visiblename: pet
+  version: 0.9.0
+  origversion: null
+  status: outdated
+  summary: Simple command-line snippet manager, written in Go
+  maintainers:
+    - wael.nasreddine@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: pet
+  visiblename: pet
+  version: 1.0.1
+  origversion: null
+  status: newest
+  summary: Simple command-line snippet manager, written in Go
+  maintainers:
+    - wael.nasreddine@gmail.com
+  licenses:
+    - MIT
 - repo: nix_stable_25_11
   srcname: pet
   visiblename: pet

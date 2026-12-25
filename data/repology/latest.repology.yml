@@ -1,17 +1,3 @@
-- repo: terra_40
-  srcname: pet
-  binname: pet
-  visiblename: pet
-  version: 1.0.1
-  origversion: 1.0.1-1.fc40
-  status: newest
-  summary: Simple command-line snippet manager
-  maintainers:
-    - owen@fyralabs.com
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: aur
   srcname: pet
   binname: pet
@@ -241,6 +227,20 @@
   summary: Simple command-line snippet manager
   maintainers:
     - termux@github
+- repo: terra_40
+  srcname: pet
+  binname: pet
+  visiblename: pet
+  version: 1.0.1
+  origversion: 1.0.1-1.fc40
+  status: newest
+  summary: Simple command-line snippet manager
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: terra_40
   srcname: pet
   binname: pet
